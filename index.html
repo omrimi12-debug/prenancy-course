@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>קורס ליווי הריון לאחיות בריאות האשה</title>
+    
+    <!-- ייבוא פונט Rubik -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    
+    <!-- ייבוא Tailwind CSS לעיצוב מהיר -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- ייבוא אייקונים -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        body {
+            font-family: 'Rubik', sans-serif;
+            scroll-behavior: smooth;
+        }
+        
+        /* אנימציה עדינה לכפתור */
+        .pulse-btn {
+            animation: pulse-animation 2s infinite;
+        }
+        
+        @keyframes pulse-animation {
+            0% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0.7); }
+            70% { box-shadow: 0 0 0 10px rgba(225, 29, 72, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(225, 29, 72, 0); }
+        }
+
+        .hero-bg {
+            background-image: linear-gradient(rgba(255, 255, 255, 0.85), rgba(255, 255, 255, 0.7)), url('https://images.unsplash.com/photo-1584515933487-779824d29309?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- ניווט עליון -->
+    <nav class="bg-white shadow-md fixed w-full z-50 transition-all duration-300" id="navbar">
+        <div class="container mx-auto px-4 py-3 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-rose-500 text-white p-2 rounded-full">
+                    <i class="fa-solid fa-heart-pulse text-lg"></i>
+                </div>
+                <span class="text-xl font-bold text-gray-800 hidden md:block">המרכז לקידום האחות</span>
+            </div>
+            
+            <div class="hidden md:flex gap-8 font-medium text-gray-600">
+                <a href="#about" class="hover:text-rose-600 transition">אודות</a>
+                <a href="#syllabus" class="hover:text-rose-600 transition">מה נלמד</a>
+                <a href="#dates" class="hover:text-rose-600 transition">מועדי רישום</a>
+                <a href="#contact" class="hover:text-rose-600 transition">צור קשר</a>
+            </div>
+
+            <a href="#dates" class="bg-rose-500 hover:bg-rose-600 text-white px-5 py-2 rounded-full font-bold transition shadow-md">
+                הרשמה לקורס
+            </a>
+        </div>
+    </nav>
+
+    <!-- הירו (חלק עליון) -->
+    <header class="hero-bg min-h-screen flex items-center justify-center pt-16 relative">
+        <div class="container mx-auto px-4 text-center z-10">
+            <span class="inline-block bg-teal-100 text-teal-800 px-4 py-1 rounded-full text-sm font-bold mb-4 border border-teal-200">
+                <i class="fa-solid fa-check me-2"></i> מוכר לגמול השתלמות
+            </span>
+            <h1 class="text-4xl md:text-6xl font-black text-gray-900 mb-4 leading-tight">
+                להפוך כל בדיקת מעקב <br>
+                <span class="text-rose-500">לרגע משנה חיים</span>
+            </h1>
+            <p class="text-xl text-gray-700 max-w-2xl mx-auto mb-8 font-light">
+                קורס ליווי הריון מתקדם לאחיות בריאות האשה בקופות החולים.
+                רכשי את הכלים הקליניים והרגשיים שיהפכו אותך לדמות המשמעותית ביותר במסע של המטופלת שלך.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <a href="#contact" class="pulse-btn bg-rose-600 hover:bg-rose-700 text-white text-lg px-8 py-4 rounded-lg font-bold shadow-lg transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-clipboard-check"></i>
+                    בדיקת זכאות ורישום
+                </a>
+                <a href="#syllabus" class="bg-white hover:bg-gray-100 text-gray-800 border border-gray-300 text-lg px-8 py-4 rounded-lg font-bold shadow transition flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-book-open"></i>
+                    לצפייה בסילבוס
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- למה הקורס הזה? -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold text-gray-900 mb-4">למה הקורס הזה נבנה בדיוק בשבילך?</h2>
+                <div class="w-24 h-1 bg-rose-500 mx-auto rounded"></div>
+                <p class="mt-4 text-gray-600 max-w-2xl mx-auto">
+                    אנחנו יודעים שב-10 דקות תור בקופה קשה לתת את כל הלב. הקורס נועד לגשר על הפער שבין הפרוטוקול הרפואי לבין הצורך הרגשי של האישה ההרה.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- כרטיס 1 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-teal-100 text-teal-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-user-nurse"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">סמכות מקצועית</h3>
+                    <p class="text-gray-600">שליטה בפרוטוקולים החדשים של משרד הבריאות לניהול הריון בסיכון נמוך וזיהוי מוקדם של סיבוכים.</p>
+                </div>
+
+                <!-- כרטיס 2 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-rose-100 text-rose-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-hands-holding-child"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">ארגז כלים רגשי</h3>
+                    <p class="text-gray-600">כלים מעולמות ה-NLP והאימון לזיהוי חרדה, הפחתת מתחים ובניית תוכנית לידה מותאמת אישית.</p>
+                </div>
+
+                <!-- כרטיס 3 -->
+                <div class="bg-gray-50 p-8 rounded-2xl border border-gray-100 hover:shadow-xl transition duration-300 transform hover:-translate-y-1">
+                    <div class="w-14 h-14 bg-blue-100 text-blue-600 rounded-full flex items-center justify-center text-2xl mb-6">
+                        <i class="fa-solid fa-laptop-medical"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">חדשנות בסיעוד</h3>
+                    <p class="text-gray-600">שילוב כלים דיגיטליים, אפליקציות למעקב הריון ורפואה מרחוק כחלק מהרצף הטיפולי בקופה.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- סילבוס -->
+    <section id="syllabus" class="py-20 bg-teal-900 text-white relative overflow-hidden">
+        <div class="absolute top-0 right-0 w-64 h-64 bg-teal-700 rounded-full filter blur-3xl opacity-30 -translate-y-1/2 translate-x-1/2"></div>
+        
+        <div class="container mx-auto px-4 relative z-10 flex flex-col md:flex-row gap-12 items-center">
+            <div class="md:w-1/2">
+                <h2 class="text-3xl font-bold mb-6">מה כוללת תוכנית הלימודים?</h2>
+                <ul class="space-y-4">
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-400 mt-1"></i>
+                        <span><strong>הטרימסטר הרביעי:</strong> הכנה להנקה, שינה וטיפול ביילוד עוד במהלך ההריון.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-400 mt-1"></i>
+                        <span><strong>תזונה ואורח חיים:</strong> תוספי תזונה, פעילות גופנית ומיתוסים נפוצים.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-400 mt-1"></i>
+                        <span><strong>ההיבט הפסיכולוגי:</strong> זיהוי דיכאון בהריון, טוקופוביה (פחד מלידה) וזוגיות.</span>
+                    </li>
+                    <li class="flex items-start gap-3">
+                        <i class="fa-solid fa-circle-check text-rose-400 mt-1"></i>
+                        <span><strong>ניהול המפגש הקצר:</strong> איך לתת מקסימום ערך ב-10 דקות בקופה.</span>
+                    </li>
+                </ul>
+            </div>
+            <div class="md:w-1/2 bg-white/10 backdrop-blur-sm p-8 rounded-xl border border-white/20">
+                <div class="flex items-center gap-4 mb-4">
+                    <i class="fa-regular fa-clock text-3xl text-rose-400"></i>
+                    <div>
+                        <div class="font-bold text-xl">60 שעות אקדמיות</div>
+                        <div class="text-teal-200 text-sm">מוכר לגמול השתלמות</div>
+                    </div>
+                </div>
+                <div class="flex items-center gap-4">
+                    <i class="fa-solid fa-certificate text-3xl text-rose-400"></i>
+                    <div>
+                        <div class="font-bold text-xl">תעודת הסמכה</div>
+                        <div class="text-teal-200 text-sm">בשיתוף המכללה למדעי הבריאות</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- מועדי רישום -->
+    <section id="dates" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl font-bold text-gray-900 text-center mb-12">מועדי פתיחה ורישום - 2024</h2>
+            
+            <div class="overflow-x-auto shadow-lg rounded-xl bg-white">
+                <table class="w-full text-right border-collapse min-w-[600px]">
+                    <thead>
+                        <tr class="bg-teal-600 text-white">
+                            <th class="p-4 rounded-tr-xl">מחזור</th>
+                            <th class="p-4">תאריך פתיחה</th>
+                            <th class="p-4">ימים ושעות</th>
+                            <th class="p-4">מיקום</th>
+                            <th class="p-4">סגירת הרשמה</th>
+                            <th class="p-4 rounded-tl-xl">סטטוס</th>
+                        </tr>
+                    </thead>
+                    <tbody class="divide-y divide-gray-100">
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-gray-800">מחזור אביב (בוקר)</td>
+                            <td class="p-4">15.05.2024</td>
+                            <td class="p-4">ימי ב', 09:00-14:00</td>
+                            <td class="p-4">תל אביב + זום</td>
+                            <td class="p-4 font-bold text-rose-600">01.05.2024</td>
+                            <td class="p-4"><span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-xs font-bold">הרשמה פתוחה</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-gray-800">מחזור קיץ (מרוכז)</td>
+                            <td class="p-4">01.07.2024</td>
+                            <td class="p-4">א' ו-ד', 09:00-15:00</td>
+                            <td class="p-4">חיפה (פרונטלי)</td>
+                            <td class="p-4">15.06.2024</td>
+                            <td class="p-4"><span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-xs font-bold">הרשמה מוקדמת</span></td>
+                        </tr>
+                        <tr class="hover:bg-gray-50 transition">
+                            <td class="p-4 font-bold text-gray-800">מחזור סתיו (ערב)</td>
+                            <td class="p-4">10.09.2024</td>
+                            <td class="p-4">ימי ד', 16:00-20:00</td>
+                            <td class="p-4">זום מלא (ONLINE)</td>
+                            <td class="p-4">20.08.2024</td>
+                            <td class="p-4"><span class="bg-gray-100 text-gray-600 px-3 py-1 rounded-full text-xs font-bold">בקרוב</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            <p class="text-center text-sm text-gray-500 mt-4">* פתיחת הקורס מותנית במינימום נרשמות. ייתכנו שינויים במיקום המפגשים הפרונטליים.</p>
+        </div>
+    </section>
+
+    <!-- טופס לידים -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto bg-white rounded-2xl shadow-2xl overflow-hidden flex flex-col md:flex-row border border-gray-100">
+                
+                <!-- צד ימין - טקסט -->
+                <div class="md:w-1/2 p-10 bg-gradient-to-br from-rose-500 to-rose-600 text-white flex flex-col justify-center relative overflow-hidden">
+                    <div class="absolute top-0 left-0 w-32 h-32 bg-white opacity-10 rounded-full -translate-x-1/2 -translate-y-1/2"></div>
+                    <div class="absolute bottom-0 right-0 w-32 h-32 bg-black opacity-10 rounded-full translate-x-1/2 translate-y-1/2"></div>
+                    
+                    <h3 class="text-3xl font-bold mb-4 relative z-10">אל תחכי לרגע האחרון</h3>
+                    <p class="mb-8 opacity-90 relative z-10">
+                        מספר המקומות בכל מחזור מוגבל ל-20 אחיות בלבד על מנת להבטיח יחס אישי ותרגול מעשי.
+                        <br><br>
+                        השאירי פרטים ונחזור אליך עם סילבוס מלא ומידע על הסדרי תשלום והנחות קופה.
+                    </p>
+                    <div class="space-y-4 relative z-10">
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-phone"></i>
+                            <span>03-1234567</span>
+                        </div>
+                        <div class="flex items-center gap-3">
+                            <i class="fa-solid fa-envelope"></i>
+                            <span>registration@nursing-il.co.il</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- צד שמאל - טופס -->
+                <div class="md:w-1/2 p-10 bg-white" id="form-container">
+                    <form id="leadForm" onsubmit="handleFormSubmit(event)">
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">שם מלא</label>
+                            <input type="text" required class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none transition" placeholder="ישראלה ישראלי">
+                        </div>
+                        
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">טלפון נייד</label>
+                            <input type="tel" required class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none transition" placeholder="050-0000000">
+                        </div>
+
+                        <div class="mb-4">
+                            <label class="block text-sm font-bold text-gray-700 mb-2">קופת חולים</label>
+                            <select class="w-full px-4 py-3 rounded-lg bg-gray-50 border border-gray-300 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 outline-none transition">
+                                <option value="" disabled selected>בחרי קופה...</option>
+                                <option value="clalit">כללית</option>
+                                <option value="maccabi">מכבי</option>
+                                <option value="meuhedet">מאוחדת</option>
+                                <option value="leumit">לאומית</option>
+                                <option value="other">אחר / פרטי</option>
+                            </select>
+                        </div>
+
+                        <button type="submit" class="w-full bg-gray-900 hover:bg-black text-white font-bold py-4 rounded-lg transition transform hover:scale-[1.02] mt-2">
+                            אני רוצה להצטרף >>
+                        </button>
+                    </form>
+
+                    <!-- הודעת תודה (מוסתרת בהתחלה) -->
+                    <div id="thankYouMessage" class="hidden h-full flex flex-col items-center justify-center text-center">
+                        <div class="w-20 h-20 bg-green-100 text-green-600 rounded-full flex items-center justify-center text-3xl mb-4">
+                            <i class="fa-solid fa-check"></i>
+                        </div>
+                        <h4 class="text-2xl font-bold text-gray-800 mb-2">תודה שנרשמת!</h4>
+                        <p class="text-gray-600">הפרטים התקבלו בהצלחה. יועצת הלימודים שלנו תחזור אליך בהקדם עם כל הפרטים.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- פוטר -->
+    <footer class="bg-gray-900 text-gray-400 py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4 flex flex-col md:flex-row justify-between items-center text-sm">
+            <div class="mb-4 md:mb-0">
+                &copy; 2024 כל הזכויות שמורות - המרכז להכשרת אחיות.
+            </div>
+            <div class="flex gap-4">
+                <a href="#" class="hover:text-white transition">תנאי שימוש</a>
+                <a href="#" class="hover:text-white transition">מדיניות פרטיות</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- סקריפט לטיפול בטופס -->
+    <script>
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            const form = document.getElementById('leadForm');
+            const btn = form.querySelector('button');
+            const originalText = btn.innerHTML;
+            
+            // שינוי כפתור לטעינה
+            btn.innerHTML = '<i class="fa-solid fa-circle-notch fa-spin"></i> שולח...';
+            btn.disabled = true;
+
+            // סימולציה של שליחה (המתנה של שנייה וחצי)
+            setTimeout(() => {
+                form.style.display = 'none';
+                document.getElementById('thankYouMessage').classList.remove('hidden');
+                // כאן ניתן להוסיף קוד לשליחת הנתונים לשרת או למערכת דיוור
+            }, 1500);
+        }
+    </script>
+</body>
+</html>
